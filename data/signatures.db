@@ -1,0 +1,11 @@
+# Zionhilt signature database
+# Format: <sha256-or-md5-hex>,<threat name>
+# Lines starting with # are comments. One signature per line.
+#
+# This is a small starter set for demonstration/testing purposes — it is
+# NOT a comprehensive malware database. The canonical EICAR antivirus test
+# string is included below since it's the standard safe way to verify any
+# scanner's detection pipeline end-to-end.
+
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f,EICAR-Test-File
+44d88612fea8a8f36de82e1278abb02f,EICAR-Test-File-MD5

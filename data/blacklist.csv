@@ -1,0 +1,13 @@
+# Zionhilt URL blacklist
+# Format: <host>,<reason>
+# Lines starting with # are comments. Subdomains of a listed host also match
+# (e.g. listing "evil-example.tk" also blocks "login.evil-example.tk").
+#
+# This is a small demonstration set, not a live threat-intel feed. For
+# production use, point this file at a maintained blocklist source and
+# refresh it on a schedule.
+
+malware-test-payload.invalid,demo entry: known malware distribution host
+phish-test-login.invalid,demo entry: credential phishing host
+fake-bank-secure-update.tk,demo entry: typosquatting/phishing host
+totally-not-a-virus.zip,demo entry: malicious download host
